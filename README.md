@@ -27,7 +27,10 @@ OpenCode (CLI), Markdown, JSON, агентная архитектура (орк�
 *(Вставьте сюда ваши скриншоты, когда загрузите на GitHub)*
 ![Работа агентов]((images/10roll.png))
 ![Готовый пост в папке]((images/10roll1.png))
-![Описание](images/10roll2.png) и так далее).
+![Описание](images/10roll2.png) 
+![Описание](images/10roll3.png)
+![Описание](images/10roll4.png)
+![Описание](images/10roll5.png)
 
 ## Как запустить
 1. Установите [OpenCode](https://opencode.ai/).
